@@ -85,13 +85,7 @@ export const ConferenceSidebar: React.FC = () => {
           <div className="font-bold">{config.contactPerson.name}</div>
           <div>{config.contactPerson.department}</div>
           <div className="pt-1">
-            <strong>Email: </strong>
-            <a
-              href={`mailto:${config.contactPerson.email}`}
-              className="text-dlsu-800 font-bold underline"
-            >
-              {config.contactPerson.email}
-            </a>
+            <strong>Email: </strong>{config.contactPerson.email}
           </div>
           <div>
             <strong>Phone: </strong>{config.contactPerson.phone}

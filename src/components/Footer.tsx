@@ -15,7 +15,7 @@ export const Footer: React.FC = () => {
               {config.acronym} &mdash; {config.fullName}
             </div>
             <p className="text-slate-600">
-              De La Salle University &bull; Center for ICT for Development (CITe4D) &bull; AdRIC
+              Center for ICT for Development (CITe4D) &bull; AdRIC
             </p>
           </div>
 

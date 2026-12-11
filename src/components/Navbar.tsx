@@ -6,8 +6,6 @@ export const Navbar: React.FC = () => {
   const navLinks = [
     { label: 'Important Dates', href: '#dates' },
     { label: 'Submission', href: '#submission' },
-    { label: 'Objectives', href: '#objectives' },
-    { label: 'Program Schedule', href: '#program' },
     { label: 'Call for Papers', href: '#scope' },
     { label: 'Registration Fees', href: '#registration' },
     { label: 'Venue', href: '#venue' },
@@ -18,11 +16,6 @@ export const Navbar: React.FC = () => {
       {/* Top University Institutional Bar */}
       <div className="bg-dlsu-800 text-white px-4 py-2 text-xs sm:text-sm font-sans font-bold tracking-wider uppercase border-b border-dlsu-900">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
-          <div>
-            <span>DE LA SALLE UNIVERSITY</span>
-            <span className="mx-2 hidden sm:inline">&bull;</span>
-            <span className="font-normal text-emerald-100 hidden sm:inline">COLLEGE OF COMPUTER STUDIES</span>
-          </div>
           <div className="text-emerald-200 font-normal text-xs">
             Center for ICT for Development (CITe4D) &bull; AdRIC
           </div>

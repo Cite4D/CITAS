@@ -1,13 +1,13 @@
 import { ConferenceConfig } from '../types/conference';
 
 export const defaultConferenceData: ConferenceConfig = {
-  version: 5,
+  version: 6,
   lastUpdated: new Date().toISOString(),
   acronym: 'CITAS 2027',
   fullName: 'International Conference on Innovation, Technology, and Analytics for Society',
-  datesText: 'February 16 to 18, 2027',
-  venueBrief: 'De La Salle University',
-  venueDetailed: 'De La Salle University, 2401 Taft Avenue, Malate, Manila 1004, Philippines',
+  datesText: 'February 24, 2027',
+  venueBrief: 'De La Salle University Manila, Henry Sy Sr. Hall, 5th floor Pardo Hall',
+  venueDetailed: '5th floor (Pardo Hall), DLSU Henry Sy Sr. Hall, 2401 Taft Ave, Malate, Manila.',
   backgroundText: [
     'The International Conference on Innovation, Technology and Analytics for Society (CITAS) 2027 is a three-day academic conference to be held on February 16 to 18, 2027 at De La Salle University, Manila, Philippines.',
     'The conference will gather faculty, researchers, students, and representatives of partner institutions to share work on innovation, technology, and analytics and their application specifically to society. It will also serve as a venue for students and aspiring researchers to present their research and capstone projects to an external audience.'
@@ -22,48 +22,28 @@ export const defaultConferenceData: ConferenceConfig = {
   importantDates: [
     {
       id: 'd1',
-      dateStr: 'December 18, 2026 (Friday)',
+      dateStr: 'January 16, 2027 (Saturday)',
       title: 'Deadline for Paper Submission',
       notes: 'Initial manuscript submission via online form.',
       isHighlight: true
     },
     {
       id: 'd2',
-      dateStr: 'January 08, 2027 (Friday)',
+      dateStr: 'January 23, 2027 (Saturday)',
       title: 'Notification of Acceptance',
       notes: 'Review outcomes and reviewers feedback released to authors.'
     },
     {
       id: 'd3',
-      dateStr: 'January 15, 2027 (Friday)',
+      dateStr: 'February 5, 2027 (Friday)',
       title: 'Deadline for Registration',
       notes: 'Author and participant registration deadline.'
     },
     {
       id: 'd4',
-      dateStr: 'January 29, 2027 (Friday)',
-      title: 'Full Paper Final Submission (Camera-Ready)',
-      notes: 'Final camera-ready copies incorporating reviewer revisions due.',
-      isHighlight: true
-    },
-    {
-      id: 'd5',
-      dateStr: 'February 16, 2027 (Tuesday)',
-      title: 'Day 1: Welcome Remarks & International Dinner',
-      notes: '5:30 PM — Welcome remarks and dinner with international guests.'
-    },
-    {
-      id: 'd6',
-      dateStr: 'February 17, 2027 (Wednesday)',
-      title: 'Day 2: Main Conference Paper & Poster Presentations',
-      notes: 'Whole day oral parallel sessions, keynote lectures, student posters, and awarding.',
-      isHighlight: true
-    },
-    {
-      id: 'd7',
-      dateStr: 'February 18, 2027 (Thursday)',
-      title: 'Day 3: Technical Workshop & Cultural Tour',
-      notes: 'Technical visit to Philippine Port Authority and cultural tour at Intramuros.'
+      dateStr: 'February 24, 2027 (Wednesday)',
+      title: 'Main Conference',
+      notes: 'Main conference paper and poster presentations.'
     }
   ],
   programSchedule: [
@@ -261,8 +241,8 @@ export const defaultConferenceData: ConferenceConfig = {
   registrationNote: 'DLSU student participants who are not paper or poster presenters can participate in the event free of charge.',
   submissionGuidelines: {
     formatName: 'Two-Column ACL Format (A4 Size)',
-    pageLimit: 'Up to six (6) pages of content, excluding references and appendices',
-    summary: 'Submissions should describe unpublished completed original work. Authors intending to submit should follow the two-column ACL format. Please note that CITAS is not an ACL event; the ACL template is adopted solely for formatting consistency.',
+    pageLimit: 'For regular paper submissions: up to six (6) pages of content, and extended abstracts: up to (2) pages of content, excluding references and appendices',
+    summary: 'Submissions should describe unpublished completed original work or extended abstracts. Authors intending to submit should follow the two-column ACL format. Please note that CITAS is not an ACL event; the ACL template is adopted solely for formatting consistency.',
     templateLatexUrl: 'https://github.com/acl-org/acl-style-files',
     templateDocxUrl: 'https://2023.aclweb.org/calls/style_and_formatting/',
     portalUrl: 'https://forms.gle/zcJwr1Lb78QzjysG8',
@@ -279,6 +259,6 @@ export const defaultConferenceData: ConferenceConfig = {
     department: 'Department of Information Technology, College of Computer Studies',
     institution: 'De La Salle University - Manila',
     phone: '+63962-045-3891',
-    email: 'cite4d@dlsu.edu.ph'
+    email: 'cite4d@dlsu.edu.ph | raphael.gonda@dlsu.edu.ph'
   }
 };
