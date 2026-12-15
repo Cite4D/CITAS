@@ -54,6 +54,7 @@ export interface ConferenceConfig {
     name: string;
     affiliation: string;
   }[];
+  studentCommittee: string[];
   topics: string[];
   registrationFees: RegistrationFee[];
   registrationNote: string;

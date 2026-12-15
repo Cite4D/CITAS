@@ -7,6 +7,7 @@ export const Navbar: React.FC = () => {
     { label: 'Important Dates', href: '#dates' },
     { label: 'Submission', href: '#submission' },
     { label: 'Call for Papers', href: '#scope' },
+    { label: 'Organizing Committee', href: '#committee' },
     { label: 'Registration Fees', href: '#registration' },
     { label: 'Venue', href: '#venue' },
   ];

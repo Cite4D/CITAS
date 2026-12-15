@@ -1,7 +1,7 @@
 import { ConferenceConfig } from '../types/conference';
 
 export const defaultConferenceData: ConferenceConfig = {
-  version: 6,
+  version: 7,
   lastUpdated: new Date().toISOString(),
   acronym: 'CITAS 2027',
   fullName: 'International Conference on Innovation, Technology, and Analytics for Society',
@@ -157,35 +157,25 @@ export const defaultConferenceData: ConferenceConfig = {
     'Philippine Society of Information Technology Educators (PSITE)'
   ],
   committeeLeadership: [
-    {
-      role: 'Program and Operation Chair',
-      name: 'Dr. Raphael Gonda',
-      affiliation: 'De La Salle University, Philippines'
-    },
-    {
-      role: 'General Chair',
-      name: 'Dr. Ryan Ebardo',
-      affiliation: 'De La Salle University, Philippines'
-    },
-    {
-      role: 'Co-Chair',
-      name: 'Dr. Jaehun Park',
-      affiliation: 'Changwon National University, South Korea'
-    },
-    {
-      role: 'Co-Chair',
-      name: 'Dr. Santoso Wibowo',
-      affiliation: 'CQUniversity, Australia'
-    }
+    { role: 'General Chair', name: 'Dr. Ryan Ebardo', affiliation: 'DLSU, Philippines' },
+    { role: 'Co-Chair', name: 'Dr. Jaehun Park', affiliation: 'Changwon National University, South Korea' },
+    { role: 'Co-Chair', name: 'Dr. Santoso Wibowo', affiliation: 'CQUniversity, Australia' },
+    { role: 'Co-Chair', name: 'Dr. Norshuhani Zamin', affiliation: 'UNITEN, Malaysia' },
+    { role: 'Program and Operation Chair', name: 'Dr. Raphael Gonda', affiliation: 'DLSU, Philippines' }
   ],
   committeeMembers: [
     { name: 'Dr. Si-Il Sung', affiliation: 'Kyonggi University, South Korea' },
-    { name: 'Dr. Norshuhani Zamin', affiliation: 'UNITEN, Malaysia' },
-    { name: 'Dr. Marnel Peradilla', affiliation: 'De La Salle University, Philippines' },
-    { name: 'Dylan Josh Lopez', affiliation: 'Chung Hua University, Taiwan' },
-    { name: 'Roger Luis Uy', affiliation: 'De La Salle University, Philippines' },
-    { name: 'John Byron Tuazon', affiliation: 'De La Salle University, Philippines' },
-    { name: 'Oliver Malabanan', affiliation: 'De La Salle University, Philippines' }
+    { name: 'Dr. Michelle Bernabe', affiliation: 'University of St. La Salle, Philippines' },
+    { name: 'Dr. Marnel Peradilla', affiliation: 'DLSU, Philippines' },
+    { name: 'Mr. Dylan Josh Lopez', affiliation: 'Chung Hua University, Taiwan' },
+    { name: 'Mr. Roger Luis Uy', affiliation: 'DLSU, Philippines' },
+    { name: 'Mr. John Byron Tuazon', affiliation: 'DLSU, Philippines' },
+    { name: 'Mr. Aris Pulumbarit', affiliation: 'DLSU, Philippines' },
+    { name: 'Mr. Oliver Malabanan', affiliation: 'DLSU, Philippines' }
+  ],
+  studentCommittee: [
+    'Ms. Rodelene Joy Leonorio',
+    'Mr. Francis Cabredo'
   ],
   topics: [
     'Artificial intelligence and expert systems',
