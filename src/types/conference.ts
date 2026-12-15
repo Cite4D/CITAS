@@ -43,6 +43,8 @@ export interface ConferenceConfig {
   publicationNote: string;
   importantDates: ImportantDate[];
   programSchedule: ProgramDay[];
+  /** Published Google Doc ("Publish to the web") URL; the schedule section is hidden when empty. */
+  scheduleEmbedUrl: string;
   invitedSpeakers: {
     name: string;
     affiliation: string;

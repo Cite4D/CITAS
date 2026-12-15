@@ -106,6 +106,37 @@ export const ConferenceMain: React.FC = () => {
         </div>
       </section>
 
+      {/* PROGRAM SCHEDULE (embedded, auto-updating published Google Doc) */}
+      {config.scheduleEmbedUrl && (
+        <section id="program" className="space-y-4">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-dlsu-900 border-b-2 border-dlsu-800 pb-2 uppercase tracking-wide">
+            Program Schedule
+          </h2>
+
+          {/* Full-bleed on phones so the embedded doc gets every pixel of width */}
+          <div className="-mx-4 sm:mx-0 border-y sm:border border-slate-400 bg-white">
+            <iframe
+              src={`${config.scheduleEmbedUrl}?embedded=true`}
+              title="CITAS 2027 Program Schedule"
+              loading="lazy"
+              className="block w-full h-[640px] sm:h-[800px] border-0"
+            />
+          </div>
+
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3 text-sm text-slate-700">
+            <a
+              href={config.scheduleEmbedUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-center bg-dlsu-800 text-white font-sans font-bold px-4 py-2.5 hover:bg-dlsu-900 transition-colors"
+            >
+              Open Full Schedule in New Tab &rarr;
+            </a>
+            <span>The schedule is subject to change.</span>
+          </div>
+        </section>
+      )}
+
       {/* III. ORGANIZING COMMITTEE */}
       <section id="committee" className="space-y-6">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-dlsu-900 border-b-2 border-dlsu-800 pb-2 uppercase tracking-wide">
