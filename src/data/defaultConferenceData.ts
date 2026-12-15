@@ -6,8 +6,9 @@ export const defaultConferenceData: ConferenceConfig = {
   acronym: 'CITAS 2027',
   fullName: 'International Conference on Innovation, Technology, and Analytics for Society',
   datesText: 'February 23–24, 2027',
-  venueBrief: 'De La Salle University Manila, Henry Sy Sr. Hall, 5th floor Pardo Hall',
-  venueDetailed: '5th floor (Pardo Hall), DLSU Henry Sy Sr. Hall, 2401 Taft Ave, Malate, Manila.',
+  venueBrief: 'De La Salle University Manila, Henry Sy Sr. Hall, Pardo & Verdure Hall',
+  venueDetailed: 'Pardo & Verdure Hall, DLSU Henry Sy Sr. Hall, 2401 Taft Ave, Malate, Manila.',
+  venueMapQuery: 'Henry Sy Sr. Hall, De La Salle University, Taft Avenue, Manila',
   backgroundText: [
     'The International Conference on Innovation, Technology and Analytics for Society (CITAS) 2027 is a three-day academic conference to be held on February 16 to 18, 2027 at De La Salle University, Manila, Philippines.',
     'The conference will gather faculty, researchers, students, and representatives of partner institutions to share work on innovation, technology, and analytics and their application specifically to society. It will also serve as a venue for students and aspiring researchers to present their research and capstone projects to an external audience.'

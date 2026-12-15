@@ -207,6 +207,19 @@ export const ConferenceMain: React.FC = () => {
         <p className="text-slate-900 text-base sm:text-lg leading-relaxed max-w-[65ch]">
           {config.venueDetailed}
         </p>
+
+        {config.venueMapQuery && (
+          <div className="border border-slate-400 bg-slate-100">
+            <iframe
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(config.venueMapQuery)}&z=17&output=embed`}
+              title="Map of the CITAS 2027 venue: Henry Sy Sr. Hall, De La Salle University"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+              className="block w-full h-[320px] sm:h-[420px] border-0"
+            />
+          </div>
+        )}
       </section>
 
       {/* VI. INQUIRIES & CONTACT PERSON */}

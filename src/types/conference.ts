@@ -38,6 +38,8 @@ export interface ConferenceConfig {
   datesText: string;
   venueBrief: string;
   venueDetailed: string;
+  /** Google Maps search text for the embedded venue map; the map is hidden when empty. */
+  venueMapQuery: string;
   backgroundText: string[];
   objectives: string[];
   publicationNote: string;
