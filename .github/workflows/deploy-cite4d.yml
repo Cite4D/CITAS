@@ -1,0 +1,54 @@
+name: Deploy to cite4d.com/citas
+
+# Builds the site on every push to main and publishes it to https://cite4d.com/citas/.
+# If the build fails, the live site stays as it was.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-cite4d
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Build
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+          echo "${GITHUB_SHA::7}" > dist/version.txt
+
+      # The key can only publish this site. It cannot open a shell on the server.
+      - name: Publish
+        env:
+          DEPLOY_KEY: ${{ secrets.CITAS_DEPLOY_KEY }}
+        run: |
+          umask 077
+          mkdir -p ~/.ssh
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/citas
+          echo '54.79.72.56 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBq5nzpQHXh81rjDheat9cYlUtExHAE5rQ5X+kAxhskM' > ~/.ssh/known_hosts
+          tar -C dist -czf site.tar.gz .
+          ssh -T -i ~/.ssh/citas -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20 \
+            citas-deploy@54.79.72.56 < site.tar.gz
+
+      - name: Remove key
+        if: always()
+        run: rm -f ~/.ssh/citas
