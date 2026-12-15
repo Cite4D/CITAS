@@ -144,47 +144,23 @@ export const ConferenceMain: React.FC = () => {
         </h2>
 
         <div className="space-y-8 max-w-[68ch]">
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse border border-slate-400 text-sm sm:text-base">
-              <thead>
-                <tr className="bg-slate-100 border-b border-slate-400">
-                  <th className="p-2.5 border-r border-slate-400 font-bold text-slate-900">Role</th>
-                  <th className="p-2.5 border-r border-slate-400 font-bold text-slate-900">Name</th>
-                  <th className="p-2.5 font-bold text-slate-900">Affiliation</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-300">
-                {config.committeeLeadership.map((person, idx) => (
-                  <tr key={idx} className="hover:bg-slate-50">
-                    <td className="p-2.5 border-r border-slate-300 text-slate-700">{person.role}</td>
-                    <td className="p-2.5 border-r border-slate-300 font-bold text-slate-900">{person.name}</td>
-                    <td className="p-2.5 text-slate-800">{person.affiliation}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <ul className="list-disc list-outside ml-6 space-y-1 text-slate-900 text-base">
+            {config.committeeLeadership.map((person, idx) => (
+              <li key={idx}>
+                {person.role} &ndash; {person.name}, {person.affiliation}
+              </li>
+            ))}
+          </ul>
 
           <div className="space-y-3">
             <h3 className="text-xl font-bold text-slate-900">Program Committee Members</h3>
-            <div className="overflow-x-auto">
-              <table className="w-full text-left border-collapse border border-slate-400 text-sm sm:text-base">
-                <thead>
-                  <tr className="bg-slate-100 border-b border-slate-400">
-                    <th className="p-2.5 border-r border-slate-400 font-bold text-slate-900">Name</th>
-                    <th className="p-2.5 font-bold text-slate-900">Affiliation</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-300">
-                  {config.committeeMembers.map((person, idx) => (
-                    <tr key={idx} className="hover:bg-slate-50">
-                      <td className="p-2.5 border-r border-slate-300 font-bold text-slate-900">{person.name}</td>
-                      <td className="p-2.5 text-slate-800">{person.affiliation}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <ul className="list-disc list-outside ml-6 space-y-1 text-slate-900 text-base">
+              {config.committeeMembers.map((person, idx) => (
+                <li key={idx}>
+                  {person.name}, {person.affiliation}
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div className="space-y-3">
