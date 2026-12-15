@@ -123,17 +123,7 @@ export const ConferenceMain: React.FC = () => {
             />
           </div>
 
-          <div className="flex flex-col sm:flex-row sm:items-center gap-3 text-sm text-slate-700">
-            <a
-              href={config.scheduleEmbedUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block text-center bg-dlsu-800 text-white font-sans font-bold px-4 py-2.5 hover:bg-dlsu-900 transition-colors"
-            >
-              Open Full Schedule in New Tab &rarr;
-            </a>
-            <span>The schedule is subject to change.</span>
-          </div>
+          <p className="text-sm text-slate-700">The schedule is subject to change.</p>
         </section>
       )}
 

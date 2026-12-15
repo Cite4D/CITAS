@@ -46,7 +46,7 @@ export const defaultConferenceData: ConferenceConfig = {
       notes: 'Main conference paper and poster presentations.'
     }
   ],
-  scheduleEmbedUrl: 'https://docs.google.com/document/d/e/2PACX-1vStdPhY1pCU08jOsaMeA8tAd7WyAJleT-r7eAzhKQnFvVKL8hkbpNpCsHBX7d8NUlrZ_R5y5IWHdo1Y/pub',
+  scheduleEmbedUrl: 'https://docs.google.com/document/d/e/2PACX-1vTCpr_YW6dy7R5AZcPX2GtMKArNot7s5lzNEyqK3inxrTbQH9pIS_hVi9o7nRBVpT2JjXqZUDRAWP2X/pub',
   programSchedule: [
     {
       dayTitle: 'Day 1: Welcome Dinner',
