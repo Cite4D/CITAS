@@ -5,7 +5,7 @@ export const defaultConferenceData: ConferenceConfig = {
   lastUpdated: new Date().toISOString(),
   acronym: 'CITAS 2027',
   fullName: 'International Conference on Innovation, Technology, and Analytics for Society',
-  datesText: 'February 24, 2027',
+  datesText: 'February 23–24, 2027',
   venueBrief: 'De La Salle University Manila, Henry Sy Sr. Hall, 5th floor Pardo Hall',
   venueDetailed: '5th floor (Pardo Hall), DLSU Henry Sy Sr. Hall, 2401 Taft Ave, Malate, Manila.',
   backgroundText: [
@@ -41,7 +41,7 @@ export const defaultConferenceData: ConferenceConfig = {
     },
     {
       id: 'd4',
-      dateStr: 'February 24, 2027 (Wednesday)',
+      dateStr: 'February 23–24, 2027 (Tuesday–Wednesday)',
       title: 'Main Conference',
       notes: 'Main conference paper and poster presentations.'
     }
