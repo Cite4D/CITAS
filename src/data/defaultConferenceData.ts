@@ -1,7 +1,7 @@
 import { ConferenceConfig } from '../types/conference';
 
 export const defaultConferenceData: ConferenceConfig = {
-  version: 7,
+  version: 8,
   lastUpdated: new Date().toISOString(),
   acronym: 'CITAS 2027',
   fullName: 'International Conference on Innovation, Technology, and Analytics for Society',
@@ -215,22 +215,26 @@ export const defaultConferenceData: ConferenceConfig = {
   ],
   registrationFees: [
     {
-      participantType: 'Local participant - paper / poster presenter (student)',
+      participantType: 'Local Student Presenter (Paper or Poster)',
       amount: 'PHP 2,500.00',
       notes: 'Requires valid student ID / verification'
     },
     {
-      participantType: 'Local participant - paper / poster presenter (professional)',
+      participantType: 'Local Professional Presenter (Paper or Poster)',
       amount: 'PHP 5,000.00',
       notes: 'Faculty, industry practitioners, and researchers'
     },
     {
-      participantType: 'International participant - paper / poster presenter (students / professors)',
+      participantType: 'International Presenter (Student or Faculty)',
       amount: 'USD 150.00',
       notes: 'Foreign delegates and authors'
+    },
+    {
+      participantType: 'Conference Attendee (Non-Presenter)',
+      amount: 'PHP 1,500.00',
+      notes: ''
     }
   ],
-  registrationNote: 'DLSU student participants who are not paper or poster presenters can participate in the event free of charge.',
   submissionGuidelines: {
     formatName: 'Two-Column ACL Format (A4 Size)',
     pageLimit: 'For regular paper submissions: up to six (6) pages of content, and extended abstracts: up to (2) pages of content, excluding references and appendices',

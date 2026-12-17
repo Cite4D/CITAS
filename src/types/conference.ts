@@ -61,7 +61,6 @@ export interface ConferenceConfig {
   studentCommittee: string[];
   topics: string[];
   registrationFees: RegistrationFee[];
-  registrationNote: string;
   submissionGuidelines: {
     formatName: string;
     pageLimit: string;

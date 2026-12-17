@@ -33,7 +33,6 @@ export const AdminModal: React.FC = () => {
   const [newTopicInput, setNewTopicInput] = useState('');
   const [submissionDraft, setSubmissionDraft] = useState({ ...config.submissionGuidelines });
   const [feesDraft, setFeesDraft] = useState<RegistrationFee[]>([...config.registrationFees]);
-  const [registrationNoteDraft, setRegistrationNoteDraft] = useState(config.registrationNote);
   const [contactDraft, setContactDraft] = useState({ ...config.contactPerson });
 
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
@@ -113,12 +112,12 @@ export const AdminModal: React.FC = () => {
   const handleUpdateFee = (idx: number, field: keyof RegistrationFee, val: string) => {
     const updated = feesDraft.map((f, i) => (i === idx ? { ...f, [field]: val } : f));
     setFeesDraft(updated);
-    updateConfig({ registrationFees: updated, registrationNote: registrationNoteDraft }, 'Fees updated');
+    updateConfig({ registrationFees: updated }, 'Fees updated');
   };
 
   const handleSaveFees = (e: React.FormEvent) => {
     e.preventDefault();
-    updateConfig({ registrationFees: feesDraft, registrationNote: registrationNoteDraft }, 'Fees updated');
+    updateConfig({ registrationFees: feesDraft }, 'Fees updated');
     showSaved('Registration fees');
   };
 
@@ -515,18 +514,6 @@ export const AdminModal: React.FC = () => {
                     </div>
                   </div>
                 ))}
-              </div>
-
-              <div>
-                <label className="block text-xs font-bold uppercase text-slate-700 mb-1">
-                  Registration Note / Free Attendance Policy
-                </label>
-                <input
-                  type="text"
-                  value={registrationNoteDraft}
-                  onChange={(e) => setRegistrationNoteDraft(e.target.value)}
-                  className="w-full p-2 border border-slate-300 text-xs"
-                />
               </div>
 
               <div className="pt-2">

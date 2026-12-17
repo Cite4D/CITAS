@@ -178,7 +178,7 @@ export const ConferenceMain: React.FC = () => {
                   Participant Type
                 </th>
                 <th className="p-3 border-r border-slate-400 font-bold text-slate-900 w-44">
-                  Amount
+                  Registration Fee
                 </th>
               </tr>
             </thead>

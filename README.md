@@ -138,13 +138,12 @@ Submissions should describe unpublished completed original work. Authors intendi
 
 ## Registration Fees
 
-| Participant Type | Amount | Details |
+| Participant Type | Registration Fee | Details |
 | :--- | :--- | :--- |
-| **Local participant &ndash; paper / poster presenter (student)** | **PHP 2,500.00** | Requires valid student ID / verification |
-| **Local participant &ndash; paper / poster presenter (professional)** | **PHP 5,000.00** | Faculty, industry practitioners, and researchers |
-| **International participant &ndash; paper / poster presenter (students / professors)** | **USD 150.00** | Foreign delegates and authors |
-
-*Note: DLSU student participants who are not paper or poster presenters can participate in the event free of charge.*
+| **Local Student Presenter (Paper or Poster)** | **PHP 2,500.00** | Requires valid student ID / verification |
+| **Local Professional Presenter (Paper or Poster)** | **PHP 5,000.00** | Faculty, industry practitioners, and researchers |
+| **International Presenter (Student or Faculty)** | **USD 150.00** | Foreign delegates and authors |
+| **Conference Attendee (Non-Presenter)** | **PHP 1,500.00** | |
 
 ---
 
