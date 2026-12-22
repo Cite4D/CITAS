@@ -7,6 +7,7 @@ import { ConferenceSidebar } from './components/ConferenceSidebar';
 import { Footer } from './components/Footer';
 import { AdminModal } from './components/admin/AdminModal';
 import { isLocalhost } from './utils/isLocalhost';
+import { ConferenceConfig } from './types/conference';
 
 const ConferencePortal: React.FC = () => {
   const { isAdminOpen, setIsAdminOpen } = useConference();
@@ -57,9 +58,9 @@ const ConferencePortal: React.FC = () => {
   );
 };
 
-export function App() {
+export function App(props: { baseData?: ConferenceConfig; storageKey?: string }) {
   return (
-    <ConferenceProvider>
+    <ConferenceProvider baseData={props.baseData} storageKey={props.storageKey}>
       <ConferencePortal />
     </ConferenceProvider>
   );

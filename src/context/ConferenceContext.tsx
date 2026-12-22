@@ -17,20 +17,32 @@ interface ConferenceContextType {
 
 const ConferenceContext = createContext<ConferenceContextType | undefined>(undefined);
 
-export const ConferenceProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+interface ConferenceProviderProps {
+  children: React.ReactNode;
+  /** Data the page starts from. Defaults to the main CITAS data. */
+  baseData?: ConferenceConfig;
+  /** Browser storage key for admin edits. Each page variant needs its own, or edits leak between them. */
+  storageKey?: string;
+}
+
+export const ConferenceProvider: React.FC<ConferenceProviderProps> = ({
+  children,
+  baseData = defaultConferenceData,
+  storageKey = STORAGE_KEY,
+}) => {
   const [config, setConfig] = useState<ConferenceConfig>(() => {
     try {
-      const stored = localStorage.getItem(STORAGE_KEY);
+      const stored = localStorage.getItem(storageKey);
       if (stored) {
         const parsed = JSON.parse(stored);
-        if (parsed.version === defaultConferenceData.version) {
-          return { ...defaultConferenceData, ...parsed };
+        if (parsed.version === baseData.version) {
+          return { ...baseData, ...parsed };
         }
       }
     } catch (e) {
       console.warn('Could not read saved config', e);
     }
-    return defaultConferenceData;
+    return baseData;
   });
 
   const [isAdminOpen, setIsAdminOpen] = useState(false);
@@ -43,7 +55,7 @@ export const ConferenceProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     };
     setConfig(updated);
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+      localStorage.setItem(storageKey, JSON.stringify(updated));
       setSaveNotice(noticeMessage);
       setTimeout(() => setSaveNotice(null), 3500);
     } catch (e) {
@@ -58,8 +70,8 @@ export const ConferenceProvider: React.FC<{ children: React.ReactNode }> = ({ ch
 
   const resetToDefault = () => {
     if (window.confirm('Reset all details back to the official CITAS 2027 proposal defaults?')) {
-      localStorage.removeItem(STORAGE_KEY);
-      setConfig(defaultConferenceData);
+      localStorage.removeItem(storageKey);
+      setConfig(baseData);
       setSaveNotice('Restored official conference defaults');
       setTimeout(() => setSaveNotice(null), 3500);
     }
@@ -88,7 +100,7 @@ export const ConferenceProvider: React.FC<{ children: React.ReactNode }> = ({ ch
             resolve({ success: false, message: 'Invalid config file: missing conference name or acronym.' });
             return;
           }
-          saveConfig({ ...defaultConferenceData, ...parsed, version: 2 }, 'Configuration loaded successfully');
+          saveConfig({ ...baseData, ...parsed, version: 2 }, 'Configuration loaded successfully');
           resolve({ success: true, message: 'Configuration loaded successfully.' });
         } catch (err) {
           resolve({ success: false, message: 'JSON parsing error: file is invalid or corrupted.' });
