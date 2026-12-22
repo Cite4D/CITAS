@@ -14,6 +14,10 @@
       if (location.pathname === '/citas') {
         location.replace('/citas/' + location.search + location.hash);
       }
+      // The live server answers /citas/international/ with this page, so send those visitors on.
+      if (/^\/citas\/international\/?$/.test(location.pathname)) {
+        location.replace('/citas/international/index.html' + location.search + location.hash);
+      }
     </script>
   </head>
   <body class="bg-white text-[#1a1a1a] font-serif antialiased selection:bg-[#00563F] selection:text-white">

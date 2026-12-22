@@ -16,6 +16,10 @@
       if (location.pathname === '/citas/international') {
         location.replace('/citas/international/' + location.search + location.hash);
       }
+      // Show the short address in the browser bar instead of .../index.html
+      if (location.pathname === '/citas/international/index.html') {
+        history.replaceState(null, '', '/citas/international/' + location.search + location.hash);
+      }
     </script>
   </head>
   <body class="bg-white text-[#1a1a1a] font-serif antialiased selection:bg-[#00563F] selection:text-white">
