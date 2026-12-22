@@ -166,6 +166,7 @@ export const defaultConferenceData: ConferenceConfig = {
     { role: 'Program and Operation Chair', name: 'Dr. Raphael Gonda', affiliation: 'DLSU, Philippines' }
   ],
   committeeMembers: [
+    { name: 'Dr. Hosung Kim', affiliation: 'Changwon National University, South Korea' },
     { name: 'Dr. Si-Il Sung', affiliation: 'Kyonggi University, South Korea' },
     { name: 'Dr. Michelle Bernabe', affiliation: 'University of St. La Salle, Philippines' },
     { name: 'Dr. Marnel Peradilla', affiliation: 'DLSU, Philippines' },
